@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" fill="none">
+  <defs>
+    <linearGradient id="churnBg" x1="0" y1="0" x2="800" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090e21" />
+      <stop offset="100%" stop-color="#191338" />
+    </linearGradient>
+    <linearGradient id="barPurple" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <linearGradient id="lineCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="460" rx="16" fill="url(#churnBg)" />
+  <rect x="24" y="22" width="752" height="44" rx="10" fill="#111a36" stroke="#a855f7" stroke-opacity="0.22" />
+  <circle cx="46" cy="44" r="5" fill="#f43f5e" fill-opacity="0.8" />
+  <circle cx="64" cy="44" r="5" fill="#f59e0b" fill-opacity="0.8" />
+  <circle cx="82" cy="44" r="5" fill="#10b981" fill-opacity="0.8" />
+  <rect x="108" y="38" width="180" height="12" rx="6" fill="#334155" fill-opacity="0.7" />
+  <rect x="572" y="32" width="186" height="24" rx="12" fill="#7c3aed" fill-opacity="0.25" stroke="#a855f7" stroke-opacity="0.45" />
+  <text x="665" y="48" text-anchor="middle" fill="#e9d5ff" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.8">SCREENSHOT PLACEHOLDER</text>
+
+  <!-- Left panel: Gauge / Risk Donut -->
+  <rect x="24" y="84" width="236" height="352" rx="14" fill="#101833" stroke="#a855f7" stroke-opacity="0.2" />
+  <rect x="44" y="106" width="120" height="12" rx="6" fill="#475569" fill-opacity="0.75" />
+  <circle cx="142" cy="222" r="64" stroke="#1e293b" stroke-width="18" />
+  <circle cx="142" cy="222" r="64" stroke="url(#lineCyan)" stroke-width="18" stroke-dasharray="285 402" stroke-linecap="round" transform="rotate(-90 142 222)" />
+  <rect x="98" y="214" width="88" height="16" rx="8" fill="#a855f7" fill-opacity="0.28" />
+  <rect x="44" y="324" width="196" height="38" rx="10" fill="#172245" />
+  <rect x="58" y="338" width="94" height="10" rx="5" fill="#64748b" fill-opacity="0.7" />
+  <rect x="178" y="338" width="46" height="10" rx="5" fill="#38bdf8" fill-opacity="0.7" />
+  <rect x="44" y="374" width="196" height="38" rx="10" fill="#172245" />
+  <rect x="58" y="388" width="110" height="10" rx="5" fill="#64748b" fill-opacity="0.7" />
+  <rect x="186" y="388" width="38" height="10" rx="5" fill="#a855f7" fill-opacity="0.75" />
+
+  <!-- Top right panel: Prediction curve -->
+  <rect x="278" y="84" width="498" height="176" rx="14" fill="#101833" stroke="#a855f7" stroke-opacity="0.2" />
+  <rect x="300" y="104" width="150" height="12" rx="6" fill="#475569" fill-opacity="0.75" />
+  <path d="M302 226 C355 215, 392 162, 448 170 C505 178, 540 132, 602 142 C660 152, 702 118, 750 124" stroke="url(#lineCyan)" stroke-width="3.5" stroke-linecap="round" />
+  <path d="M302 226 C355 215, 392 162, 448 170 C505 178, 540 132, 602 142 C660 152, 702 118, 750 124 L750 238 L302 238 Z" fill="url(#lineCyan)" fill-opacity="0.12" />
+
+  <!-- Bottom right panel: Feature importance bars -->
+  <rect x="278" y="276" width="498" height="160" rx="14" fill="#101833" stroke="#a855f7" stroke-opacity="0.2" />
+  <rect x="300" y="296" width="140" height="12" rx="6" fill="#475569" fill-opacity="0.75" />
+  <rect x="300" y="328" width="90" height="10" rx="5" fill="#64748b" fill-opacity="0.7" />
+  <rect x="406" y="326" width="320" height="14" rx="7" fill="url(#barPurple)" />
+  <rect x="300" y="358" width="90" height="10" rx="5" fill="#64748b" fill-opacity="0.7" />
+  <rect x="406" y="356" width="248" height="14" rx="7" fill="url(#barPurple)" fill-opacity="0.82" />
+  <rect x="300" y="388" width="90" height="10" rx="5" fill="#64748b" fill-opacity="0.7" />
+  <rect x="406" y="386" width="184" height="14" rx="7" fill="url(#barPurple)" fill-opacity="0.64" />
+</svg>

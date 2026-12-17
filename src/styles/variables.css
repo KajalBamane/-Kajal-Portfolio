@@ -1,0 +1,55 @@
+:root {
+  /* Core Dark Navy & Purple Palette */
+  --bg-primary: #060919;
+  --bg-secondary: #0b1124;
+  --bg-elevated: rgba(15, 23, 46, 0.58);
+  --bg-elevated-hover: rgba(22, 32, 64, 0.72);
+  --bg-nav: rgba(6, 9, 25, 0.78);
+
+  /* Brand & Accent Gradients */
+  --purple-deep: #5b21b6;
+  --purple-primary: #7c3aed;
+  --purple-bright: #a855f7;
+  --purple-soft: #c084fc;
+  --indigo-accent: #6366f1;
+  --cyan-highlight: #38bdf8;
+
+  --gradient-accent: linear-gradient(135deg, #7c3aed 0%, #a855f7 52%, #38bdf8 100%);
+  --gradient-button: linear-gradient(135deg, #7c3aed 0%, #9333ea 100%);
+  --gradient-button-hover: linear-gradient(135deg, #8b5cf6 0%, #a855f7 100%);
+  --gradient-text: linear-gradient(120deg, #ffffff 10%, #e9d5ff 55%, #a855f7 100%);
+
+  /* Borders & Glassmorphism */
+  --border-subtle: rgba(168, 85, 247, 0.18);
+  --border-hover: rgba(192, 132, 252, 0.45);
+  --border-light: rgba(255, 255, 255, 0.08);
+  --blur-glass: blur(18px);
+
+  /* Typography */
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Shadows & Glows */
+  --shadow-card: 0 12px 40px -10px rgba(2, 6, 23, 0.7),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.06);
+  --shadow-glow: 0 10px 35px -8px rgba(124, 58, 237, 0.45);
+  --shadow-glow-lg: 0 20px 50px -12px rgba(168, 85, 247, 0.35);
+
+  /* Layout & Radius */
+  --container-max: 1180px;
+  --nav-height: 76px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 9999px;
+
+  /* Transitions */
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 200ms var(--ease-smooth);
+  --transition-base: 320ms var(--ease-smooth);
+}

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" fill="none">
+  <defs>
+    <linearGradient id="salesBg" x1="0" y1="0" x2="800" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090e21" />
+      <stop offset="100%" stop-color="#16143a" />
+    </linearGradient>
+    <linearGradient id="colGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c084fc" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.65" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="460" rx="16" fill="url(#salesBg)" />
+  <rect x="24" y="22" width="752" height="44" rx="10" fill="#111a36" stroke="#a855f7" stroke-opacity="0.22" />
+  <rect x="44" y="38" width="190" height="12" rx="6" fill="#334155" fill-opacity="0.75" />
+  <rect x="572" y="32" width="186" height="24" rx="12" fill="#7c3aed" fill-opacity="0.25" stroke="#a855f7" stroke-opacity="0.45" />
+  <text x="665" y="48" text-anchor="middle" fill="#e9d5ff" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.8">SCREENSHOT PLACEHOLDER</text>
+
+  <!-- KPI Row -->
+  <rect x="24" y="84" width="176" height="84" rx="12" fill="#101833" stroke="#a855f7" stroke-opacity="0.2" />
+  <rect x="42" y="102" width="84" height="10" rx="5" fill="#64748b" fill-opacity="0.7" />
+  <rect x="42" y="124" width="118" height="20" rx="6" fill="#a855f7" fill-opacity="0.32" />
+
+  <rect x="216" y="84" width="176" height="84" rx="12" fill="#101833" stroke="#a855f7" stroke-opacity="0.2" />
+  <rect x="234" y="102" width="84" height="10" rx="5" fill="#64748b" fill-opacity="0.7" />
+  <rect x="234" y="124" width="118" height="20" rx="6" fill="#38bdf8" fill-opacity="0.32" />
+
+  <rect x="408" y="84" width="176" height="84" rx="12" fill="#101833" stroke="#a855f7" stroke-opacity="0.2" />
+  <rect x="426" y="102" width="84" height="10" rx="5" fill="#64748b" fill-opacity="0.7" />
+  <rect x="426" y="124" width="118" height="20" rx="6" fill="#818cf8" fill-opacity="0.32" />
+
+  <rect x="600" y="84" width="176" height="84" rx="12" fill="#101833" stroke="#a855f7" stroke-opacity="0.2" />
+  <rect x="618" y="102" width="84" height="10" rx="5" fill="#64748b" fill-opacity="0.7" />
+  <rect x="618" y="124" width="118" height="20" rx="6" fill="#c084fc" fill-opacity="0.32" />
+
+  <!-- Main Bar Chart -->
+  <rect x="24" y="186" width="474" height="250" rx="14" fill="#101833" stroke="#a855f7" stroke-opacity="0.2" />
+  <rect x="46" y="208" width="150" height="12" rx="6" fill="#475569" fill-opacity="0.75" />
+  <rect x="58" y="316" width="34" height="92" rx="6" fill="url(#colGrad)" />
+  <rect x="112" y="282" width="34" height="126" rx="6" fill="url(#colGrad)" />
+  <rect x="166" y="302" width="34" height="106" rx="6" fill="url(#colGrad)" />
+  <rect x="220" y="254" width="34" height="154" rx="6" fill="url(#colGrad)" />
+  <rect x="274" y="272" width="34" height="136" rx="6" fill="url(#colGrad)" />
+  <rect x="328" y="238" width="34" height="170" rx="6" fill="url(#colGrad)" />
+  <rect x="382" y="262" width="34" height="146" rx="6" fill="url(#colGrad)" />
+  <rect x="436" y="248" width="34" height="160" rx="6" fill="url(#colGrad)" />
+
+  <!-- Right Side Category Split -->
+  <rect x="514" y="186" width="262" height="250" rx="14" fill="#101833" stroke="#a855f7" stroke-opacity="0.2" />
+  <rect x="536" y="208" width="132" height="12" rx="6" fill="#475569" fill-opacity="0.75" />
+  <circle cx="645" cy="306" r="56" stroke="#1e293b" stroke-width="20" />
+  <circle cx="645" cy="306" r="56" stroke="#a855f7" stroke-width="20" stroke-dasharray="180 352" transform="rotate(-90 645 306)" />
+  <circle cx="645" cy="306" r="56" stroke="#38bdf8" stroke-width="20" stroke-dasharray="95 352" stroke-dashoffset="-184" transform="rotate(-90 645 306)" />
+  <rect x="546" y="394" width="84" height="10" rx="5" fill="#a855f7" fill-opacity="0.65" />
+  <rect x="652" y="394" width="84" height="10" rx="5" fill="#38bdf8" fill-opacity="0.65" />
+</svg>
