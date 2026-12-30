@@ -96,7 +96,7 @@ export const PORTFOLIO_DATA = {
         'Joblib',
         'Google Gemini AI',
       ],
-      imageUrl: '/assets/project-churn-placeholder.svg',
+      imageUrl: '/assets/churn-dashboard.png',
       imageAlt: 'AI-Powered Customer Churn Prediction & Retention Analytics preview placeholder',
       isPlaceholderImage: true,
       liveDemoUrl: 'https://customer-churn-insights-kb.streamlit.app/',
