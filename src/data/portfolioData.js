@@ -72,17 +72,36 @@ export const PORTFOLIO_DATA = {
 
   projects: [
     {
-      id: 'customer-churn',
-      title: 'AI-Powered Customer Churn Prediction',
-      category: 'Machine Learning & Analytics',
-      status: 'In Progress',
+      id: 'customer-churn-retention',
+      title: 'AI-Powered Customer Churn Prediction & Retention Analytics',
+      category: 'Machine Learning & GenAI',
       description:
-        'End-to-end predictive analytics project designed to analyze customer behavior patterns and identify churn risk factors using data preprocessing, exploratory analysis, and machine learning classification.',
-      technologies: ['Python', 'Pandas', 'NumPy', 'Matplotlib', 'Seaborn', 'Machine Learning'],
+        'Developed an end-to-end AI-powered customer churn prediction application using Machine Learning to identify high-risk customers, analyze churn patterns, and generate actionable customer retention strategies using Google Gemini AI.',
+      features: [
+        'Customer Churn Risk Prediction',
+        'High-Risk and Low-Risk Customer Identification',
+        'Interactive Analytics and Visualizations',
+        'Gemini AI-powered Customer Analysis',
+        'AI-generated Retention Strategies',
+        'Batch Customer Prediction and History Management',
+      ],
+      technologies: [
+        'Python',
+        'Pandas',
+        'NumPy',
+        'Scikit-learn',
+        'Random Forest',
+        'Streamlit',
+        'Plotly',
+        'Joblib',
+        'Google Gemini AI',
+      ],
       imageUrl: '/assets/project-churn-placeholder.svg',
-      imageAlt: 'AI-Powered Customer Churn Prediction — dashboard in progress placeholder',
+      imageAlt: 'AI-Powered Customer Churn Prediction & Retention Analytics preview placeholder',
       isPlaceholderImage: true,
-      githubUrl: 'https://github.com/KajalBamane',
+      liveDemoUrl: 'https://customer-churn-insights-kb.streamlit.app/',
+      githubUrl:
+        'https://github.com/KajalBamane/AI-Powered-Customer-Churn-Prediction-Retention-Analytics',
     },
     {
       id: 'ecommerce-sales',
